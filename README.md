@@ -34,6 +34,21 @@ Me interesa menos lo que una herramienta hace y más lo que le cambia a quien la
 ---
 <details>
 <summary>
+<b>🪑 Fondar Home & Design 🪑</b>
+</summary>
+<br>
+<p align="center">Tienda online de muebles de madera maciza, con catálogo, carrito y pedidos a medida. Hecha en Tricode Studio.<br><a href="https://www.fondarhome.com">fondarhome.com</a></p>
+<p align="center">
+   <img width="40%" src="./images/fondar.jpg" alt="Fondar: portada" />
+   <img width="40%" src="./images/fondar-b.jpg" alt="Fondar: catálogo" />
+   <img width="40%" src="./images/fondar-c.jpg" alt="Fondar: ficha de producto" />
+   <img width="40%" src="./images/fondar-d.jpg" alt="Fondar: muebles a medida" />
+</p>
+</details>
+
+---
+<details>
+<summary>
 <b>🏕️ Calaguala 🏕️</b>
 </summary>
 <br>
@@ -77,8 +92,6 @@ Me interesa menos lo que una herramienta hace y más lo que le cambia a quien la
 </details>
 
 ---
-
-🪑 También en Tricode: [**Fondar Home & Design**](https://www.fondarhome.com), tienda online de muebles de madera maciza con cotización a medida.
 
 <sub>Gran parte de mi trabajo está en repositorios privados, así que acá se ve solo una parte.</sub>
 
