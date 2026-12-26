@@ -2,10 +2,16 @@
   <img src="./images/tricode-banner.png" alt="Tricode Studio: diseño y software que tus clientes usan todos los días" width="100%" />
 </a>
 
-# Hola, soy Juan Diego 👋
+# 🌎Aló Earth🌍
+
+### 🙋🏻 I'm Juan Diego
 
 **Co-fundador de [Tricode Studio](https://www.tricode.studio) · Producto, clientes y desarrollo full stack**
 📍 Trinidad, Uruguay
+
+- ✅ Self-taught
+- 🧠 Creator of solutions through logical thinking
+- ♟️ I like playing chess
 
 Vengo del diseño gráfico y eso marca todo lo que hago. En Tricode Studio me ocupo de que cada proyecto empiece con una buena conversación y termine en algo que el cliente usa todos los días.
 
@@ -39,8 +45,6 @@ Un juego de palabras para jugar en familia, inspirado en el Tutti Frutti. El cel
 ## Hablemos
 
 [LinkedIn](https://www.linkedin.com/in/juan-diego-elissalde-gudefin/) · [tricode.studio](https://www.tricode.studio) · [Instagram](https://instagram.com/tricode.studio) · [contacto@tricode.studio](mailto:contacto@tricode.studio)
-
-Fuera del código, juego al ajedrez ♟️
 
 ---
 
