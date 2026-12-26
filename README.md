@@ -6,7 +6,7 @@
 
 ### 🙋🏻 I'm Juan Diego
 
-**Co-fundador de [Tricode Studio](https://www.tricode.studio) · Producto, clientes y desarrollo full stack**
+**Co-fundador de [Tricode Studio](https://www.tricode.studio) · Producto, clientes y desarrollo full stack**<br>
 📍 Trinidad, Uruguay
 
 - ✅ Self-taught
@@ -17,23 +17,70 @@ Vengo del diseño gráfico y eso marca todo lo que hago. En Tricode Studio me oc
 
 Me interesa menos lo que una herramienta hace y más lo que le cambia a quien la usa.
 
-## Lo que hacemos en Tricode
+# 📺 Some Projects
 
-| Proyecto | Qué es |
-| --- | --- |
-| [**KeepAero**](https://keepaero.com) | Software de mantenimiento aeronáutico: horas de vuelo, vencimientos y órdenes de trabajo. |
-| [**Fondar Home & Design**](https://www.fondarhome.com) | Tienda online de muebles de madera maciza, con cotización de muebles a medida. |
-| [**Calaguala**](https://www.calagualacamp.com) | Sitio con solicitud de reservas para un camping y glamping en La Paloma, Rocha. |
+<details open>
+<summary>
+<b>✈️ KeepAero ✈️</b>
+</summary>
+<br>
+<p align="center">Software de mantenimiento aeronáutico de Tricode Studio: horas de vuelo, vencimientos y órdenes de trabajo.<br><a href="https://keepaero.com">keepaero.com</a></p>
+<p align="center">
+   <img width="40%" src="./images/keepaero.jpg" alt="KeepAero: panel en escritorio" />
+   <img width="40%" src="./images/keepaero-b.jpg" alt="KeepAero: panel en el celular" />
+</p>
+</details>
 
-Gran parte de mi trabajo está en repositorios privados de clientes, así que acá se ve solo una parte.
+---
+<details>
+<summary>
+<b>🏕️ Calaguala 🏕️</b>
+</summary>
+<br>
+<p align="center">Sitio con solicitud de reservas para un camping y glamping en La Paloma, Rocha. Hecho en Tricode Studio.<br><a href="https://www.calagualacamp.com">calagualacamp.com</a></p>
+<p align="center">
+   <img width="40%" src="./images/calaguala.jpg" alt="Calaguala: portada" />
+   <img width="40%" src="./images/calaguala-b.jpg" alt="Calaguala: opciones de alojamiento" />
+   <img width="40%" src="./images/calaguala-c.jpg" alt="Calaguala: experiencias" />
+   <img width="40%" src="./images/calaguala-d.jpg" alt="Calaguala: guía de La Paloma" />
+</p>
+</details>
 
-## Proyecto propio
+---
+<details>
+<summary>
+<b>🐂 Ricardo L. Díaz 🐂</b>
+</summary>
+<br>
+<p align="center">Sitio de un escritorio rural de Trinidad: servicios, remates, lotes y precios de referencia. Hecho en Tricode Studio.<br><a href="https://ricardoldiaz.vercel.app">ricardoldiaz.vercel.app</a></p>
+<p align="center">
+   <img width="40%" src="./images/ricardo-l-diaz.jpg" alt="Ricardo L. Díaz: portada" />
+   <img width="40%" src="./images/ricardo-l-diaz-b.jpg" alt="Ricardo L. Díaz: quiénes son" />
+   <img width="40%" src="./images/ricardo-l-diaz-c.jpg" alt="Ricardo L. Díaz: servicios" />
+   <img width="40%" src="./images/ricardo-l-diaz-d.jpg" alt="Ricardo L. Díaz: precios de referencia" />
+</p>
+</details>
 
-### [Word Blitz](https://github.com/Juan-Diego-E/Word-Blitz)
+---
+<details>
+<summary>
+<b>⚡ Word Blitz ⚡</b>
+</summary>
+<br>
+<p align="center">Proyecto propio: un juego de palabras para jugar en familia, inspirado en el Tutti Frutti. El celular es el control y la tele es el tablero.<br>React 19 · TypeScript · Vite · Zustand · PartyKit · PWA<br><a href="https://word-blitz-one.vercel.app">Jugar</a> · <a href="https://github.com/Juan-Diego-E/Word-Blitz">Código</a></p>
+<p align="center">
+   <img width="40%" src="./images/word-blitz.jpg" alt="Word Blitz: elección de modo" />
+   <img width="40%" src="./images/word-blitz-b.jpg" alt="Word Blitz: modo Clásico" />
+   <img width="40%" src="./images/word-blitz-c.jpg" alt="Word Blitz: modo 1000 Nombres" />
+   <img width="40%" src="./images/word-blitz-d.jpg" alt="Word Blitz: modo Órbita" />
+</p>
+</details>
 
-Un juego de palabras para jugar en familia, inspirado en el Tutti Frutti. El celular es el control y la tele es el tablero, sincronizados en tiempo real.
+---
 
-`React 19` `TypeScript` `Vite` `Zustand` `PartyKit` `PWA` · [**Jugar →**](https://word-blitz-one.vercel.app)
+🪑 También en Tricode: [**Fondar Home & Design**](https://www.fondarhome.com), tienda online de muebles de madera maciza con cotización a medida.
+
+<sub>Gran parte de mi trabajo está en repositorios privados, así que acá se ve solo una parte.</sub>
 
 ## Con qué trabajo
 
